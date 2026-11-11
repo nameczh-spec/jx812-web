@@ -1,0 +1,15 @@
+{
+  "name": "鲸析 · 通用资料条目框架（网页版）",
+  "short_name": "鲸析",
+  "description": "真题浏览、检索筛选、命题分析与可视化；数据本地计算，手机平板可用",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2f6fed",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

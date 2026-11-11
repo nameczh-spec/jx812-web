@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>考研英语一 · 大小作文资料（2027）</title>
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--text:#1c2028;--text2:#5a6270;--line:#e3e6ec;--brand:#2f6fed;--brand-soft:#eaf1ff;--code-bg:#f2f4f8;--fs:16px;--top-h:52px}
+[data-theme="dark"]{--bg:#14171c;--surface:#1c2027;--text:#e8ebf0;--text2:#a2aab8;--line:#30363f;--brand:#6f9bff;--brand-soft:#202c46;--code-bg:#222731}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;-webkit-text-size-adjust:100%}
+.top{position:sticky;top:0;height:var(--top-h);z-index:40;display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--surface);border-bottom:1px solid var(--line)}
+.top b{font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.top input{width:min(210px,34vw);padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-size:.82rem}
+.top button,.cp{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:8px;padding:5px 9px;font-size:.8rem;cursor:pointer;white-space:nowrap}
+.top button:active,.cp:active{background:var(--brand-soft)}
+#toc{position:fixed;top:var(--top-h);bottom:0;left:0;width:262px;overflow-y:auto;padding:14px 10px calc(20px + env(safe-area-inset-bottom));background:var(--surface);border-right:1px solid var(--line);z-index:30}
+#toc a{display:block;color:var(--text2);text-decoration:none;font-size:.8rem;padding:4px 6px;border-radius:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#toc a:hover,#toc a.cur{background:var(--brand-soft);color:var(--brand)}
+#toc a.lv2{padding-left:16px}#toc a.lv3{padding-left:28px}
+main{max-width:900px;margin:0 auto;padding:22px 20px calc(60px + env(safe-area-inset-bottom));min-width:0}
+body{max-width:100%;overflow-x:hidden}
+#doc h1{font-size:1.65rem;line-height:1.35;margin:.2em 0 .8em}
+#doc h2{font-size:1.28rem;margin:1.9em 0 .6em;padding-bottom:.3em;border-bottom:1px solid var(--line)}
+#doc h3{font-size:1.08rem;margin:1.5em 0 .5em}
+#doc h4{font-size:1rem;margin:1.2em 0 .4em}
+#doc p,#doc li{font-size:.98rem;color:var(--text)}
+#doc strong{color:var(--text);font-weight:650}
+#doc code{background:var(--code-bg);padding:.1em .35em;border-radius:4px;font-size:.86em;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+#doc pre{position:relative;background:var(--code-bg);border:1px solid var(--line);border-radius:10px;padding:16px 14px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;margin:12px 0}
+#doc pre code{background:none;padding:0;font-size:.88rem;line-height:1.75}
+.cp{position:absolute;top:7px;right:7px;font-size:.72rem;padding:3px 7px;opacity:.75}
+blockquote{margin:12px 0;padding:10px 14px;border-left:3px solid var(--brand);background:var(--brand-soft);border-radius:0 8px 8px 0;color:var(--text2);font-size:.92rem}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:min(520px,100%);font-size:.9rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--code-bg);font-weight:650}
+hr{border:0;border-top:1px solid var(--line);margin:1.8em 0}
+#doc ul,#doc ol{padding-left:1.4em}
+#doc li{margin:.35em 0}
+#hint{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));background:var(--brand);color:#fff;padding:6px 11px;border-radius:20px;font-size:.78rem;z-index:50;display:none}
+.hit{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+.hide{display:none}
+@media(max-width:860px){
+  #toc{transform:translateX(-102%);transition:transform .22s;box-shadow:6px 0 24px rgba(0,0,0,.13);width:min(280px,84vw)}
+  #toc.open{transform:none}
+  main{padding:16px 13px calc(50px + env(safe-area-inset-bottom))}
+  .top input{width:min(150px,30vw)}
+}
+@media(max-width:380px){.top b{font-size:.82rem}.top input{width:110px}}
+@media print{.top,#toc,.cp,#hint{display:none}main{max-width:none;padding:0}body{background:#fff;color:#000}#doc pre,th,td,blockquote{background:#fff}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<header class="top">
+  <button id="menu" aria-label="目录">☰</button>
+  <b>英一作文 · 去模板化资料</b>
+  <input id="q" placeholder="搜索…" aria-label="搜索">
+  <button id="fs-" aria-label="缩小字号">A−</button><button id="fs+" aria-label="放大字号">A＋</button>
+  <button id="theme" aria-label="切换主题">◐</button>
+</header>
+<aside id="toc"></aside>
+<main id="doc"></main>
+<div id="hint"></div>
+<script id="md" type="text/plain"># 考研英语一 · 大小作文资料（2027 备考版）
+
+> 整理时间：2026-11-12　适用：英语一（201）
+> 核心目标：**给一套能直接用、但看不出是模板的东西**，外加一套自己攒得起来的词。
+> 全部英文段落为重新撰写，刻意避开市面流传的高频模板句；标注「骨架」的句子可背，标注「必须自己写」的位置请不要背。
+
+---
+
+## 0. 先看考情：为什么"背模板"这条路已经走不通
+
+| 项目 | 要求 | 分值 |
+|---|---|---|
+| 小作文（Part A） | 约 100 词，书信 / 通知 / 告示 / 备忘录 | 10 分 |
+| 大作文（Part B） | 160–200 词，图画 / 图表 | 20 分 |
+
+**2026 考研英语一（2025 年 12 月考）的两个新信号**（多家机构与真题参考答案交叉印证）：
+
+- 大作文**首次考双图表**：一组关于"养老机器人"的调查，一张是消费者接受度（接受 / 部分接受 / 不接受），一张是首要顾虑排序（安全 / 价格 / 便利）。往年英一以**图画作文**为主，这一下把只准备了图画模板的人打了个措手不及。
+- 小作文是**家书介绍信**：给 Paul 介绍"中国家庭手写家书"、回答他的问题并告知展览。任务不再是单一"建议信/邀请信"，而是"介绍 + 答疑 + 邀请"叠在一起。
+
+> ⚠️ 关于 2026 真题的两处口径分歧，别被带偏：
+> ① 大作文各机构转述的**百分比数字互相打架**（46.3% / 39.3% / 32.8% / 27.9% 在"接受度"和"顾虑"两组之间被不同来源对调），考场上**一律以你手上的原卷为准**，不要背任何资料里的数字。
+> ② 有机构说小作文是"建议+投诉复合任务"或"旅游视频回信"，与真题参考答案 PDF 不一致；共同结论只是"任务复合化"，具体题目以官方真题为准。
+> 另有"2027 大作文字数上调到约 200 词"的说法，**未见官方大纲确认**，按 160–200 词准备即可，写满 180–195 词最稳。
+
+**阅卷现实**：按档给分（大作文 17–20 / 13–16 / 9–12 / 5–8 / 1–4；小作文 9–10 / 7–8 / 5–6 / 3–4 / 1–2）。两位老师独立打分，分差过大作废。近年明确"反模板化"：**同质化句式、低端词汇、通篇空话会被直接降档**，雷同卷会被重点筛查；"旱区"（如江苏、北京）压分更明显。阅卷第一眼看是否跑题，其次语言，再是结构与内容。
+
+**一句话结论**：框架可以留，**句子必须自己造**；只背图画作文已经不够，必须同时准备「图画 / 单图表 / 双图表」三种开篇模块。
+
+---
+
+## 1. 站在成熟辅导的肩膀上：他们到底教对了什么
+
+联网核对了几家主流方法论，取舍如下（不是让你全买，是取各自有用的那一块）：
+
+| 老师 / 书 | 核心方法 | 值得拿走的 | 要避开的坑 |
+|---|---|---|---|
+| 王江涛《考研英语高分写作》 | 背诵输入 → 仿写输出，20 篇大作文 + 10 篇小作文 | 范文语料质量高，可按话题当**素材库**用 | 直接默范文最容易撞模板；范文太多，背不完还易忘 |
+| 潘赟《九宫格写作法》 | 三段拆成九个模块，逐块攻破、搭积木 | **模块化**思路：每个功能句给多个备选，考场自由组合 | 模块本身也是别人写的，仍需自己改写 |
+| 石雷鹏《30 个功能句》 | 功能句 + 七步法（抄写→英译汉→汉译英→对比找差→专攻错处→背写全文→举一反三） | **带写输出**最治"下笔空白"；七步法适合自己练 | 功能句用的人多，原句照抄仍会撞 |
+| Monkey（边明锐） | 3 小时极简，时间效率优先 | 冲刺期时间紧时的兜底 | 语料深度有限 |
+| 新东方在线 / 启航 / 新航道 2027 反模板文章 | 建语料库、放弃万能开头、原创内容 ≥ 50% | **禁用句清单 + 三处改造法**（见下） | 各家"预测题"只能当话题练手 |
+
+**四家共识**：反模板 ≠ 反框架。三段式（引入 → 展开 → 收束）是骨架，可以固定；**具体表达、词汇、句式自己组织**。建议原创内容至少占一半，模板句只用来搭框架。
+
+### 1.1 禁用句清单（这些已经被用烂，看到就换）
+
+| 烂大街 | 为什么扣分 |
+|---|---|
+| `With the development of society / economy and technology...` | 最典型的模板开头，阅卷一眼识别 |
+| `As is vividly shown in the picture...` / `As can be seen from the chart...` | 几乎人手一句 |
+| `It goes without saying that...` / `There is no denying that...` | 空转，零信息量 |
+| `Every coin has two sides.` | 陈词，且不体现思辨 |
+| `First and foremost... Moreover... Last but not least...` 三连 | 机械连接，段落像填空 |
+| `Only by doing so can we...` / `In a word / All in all / To sum up...` | 万能结尾，同质化最高 |
+| `I think / in my opinion` | 立场表达太弱 |
+| `For example, many people...` | 假例证，无具体信息 |
+
+> 替换原则不是"换个高级词"，而是**换一种句式和信息量**：用一个具体名词短语开头、用画面细节代替"如图所示"、用让步反驳代替三点罗列。
+
+### 1.2 三处改造法（拿到任何模板句都这么改）
+
+1. **连接词换掉，且改用语义衔接**：不要通篇 `however / therefore / moreover`。递进用 `more to the point`、`what matters more`、`in turn`；转折用 `that said`、`even so`、`whereas`；因果用 `stem from`、`give rise to`、`is rooted in`。最好的衔接其实**不靠连接词**，靠上句末尾的信息自然带出下句。
+2. **句型改写**：主动↔被动、简单句↔复合句、分词作状语、同位语补充、强调句 `It is X, not Y, that...`、倒装 `Rarely does...`。只改一两个词不算改写。
+3. **笼统词换成话题专属词**：`technology` → `generative AI / algorithmic recommendation`；`good` → `sound / worthwhile`；`problem` → `a design flaw / a care-giving gap`。这一步是"不像模板"最见效的地方，因为它逼着你写**和这道题有关的内容**。
+
+### 1.3 积木化：把作文拆成 6 个模块，每个备 3 种说法
+
+| 模块 | 功能 | 考场怎么选 |
+|---|---|---|
+| M1 开篇描述 | 让阅卷人知道你看懂了图 | 图画用"细节切入"，单图表用"数据+极值"，双图表用"两图关系" |
+| M2 点题 / 寓意 | 从具象跳到抽象 | 用 `less about A than about B` 这类比较结构，别用 `The picture tells us that...` |
+| M3 原因层 1 | 个人层面 | 具体到"谁、做了什么、结果如何" |
+| M4 原因层 2 | 制度 / 社会层面 | 与 M3 形成递进，不要平行罗列 |
+| M5 例证 / 让步 | 显示思辨 | 一个具体例子，或 `Admittedly... Yet...` 一组 |
+| M6 收束 | 观点 + 可执行建议 | 给"谁该做什么"，别喊口号 |
+
+每个模块准备 **2–3 个不同风格**的备选句，考场按题目现挑现组。这样即使和别人用同一套骨架，成文也不会撞。
+
+---
+
+## 2. 大作文：三套框架 + 完整示范
+
+### 2.1 图画作文（哲理 / 品质 / 社会现象）
+
+**三段骨架**（【骨架】可背，【自己写】必须填具体内容）：
+
+- **段 1（3 句，约 45 词）**：具体画面 → 一个关键细节 → 寓意
+  - 【骨架 A】`A [主体] [动作], while [对照主体] [动作].` —— 直接白描，不用"如图所示"
+  - 【骨架 B】`The detail that carries the weight here is [细节].`
+  - 【骨架 C·点题】`What is at stake, then, is not [表层] but [抽象主题].` / `The drawing is less about [表层] than about [抽象].`
+- **段 2（5–7 句，约 100 词）**：`[现象] has less to do with [常见解释] than with [深层原因].` → `At the individual level, ...` → `Institutions amplify this: ...` → `Consider [具体例子], where ...` → `Admittedly, ... Yet ...`
+- **段 3（2–3 句，约 40 词）**：`The point is not to [极端做法] but to [平衡做法].` → `[具体主体] would do better to [具体动作], so that [结果].`
+
+**完整示范（话题：生成式 AI 与独立思考，约 190 词）** —— 通篇不含禁用句：
+
+```
+A student sits at a desk, a chatbot window open beside an unfinished essay, his cursor
+blinking over a blank line. The drawing offers no villain: the machine is simply there,
+waiting to fill the space where a thought should have been. What is at stake, then, is
+not technology but the habit of thinking before asking.
+
+Generative tools have made the first draft almost free, and that is precisely the problem.
+At the individual level, an answer delivered before a question has been properly formed
+short-circuits the struggle in which understanding actually develops; students who
+outsource the framing of a problem rarely notice that the framing was the harder part.
+Institutions amplify this. Curricula still reward the polished product, so a fluent,
+machine-smoothed paragraph scores better than a clumsy but honest attempt, and the
+incentive quietly migrates from reasoning to presentation. Admittedly, used as a critic
+rather than a ghostwriter, these systems can expose weak arguments faster than any tutor.
+Yet that use presupposes a draft worth criticising — something only the learner can produce.
+
+Universities would do better to assess the process: require a short note on how a claim
+was reached, or an oral defence of one paragraph. Such small frictions would keep the tool
+where it belongs — after the thinking, not instead of it.
+```
+
+> 为什么它"不像模板"：开头是具体画面而非套话；论证从个人跳到制度再让步反驳，不是三点罗列；结尾给的是可执行动作（要求附一句思路说明 / 口头答辩一段），不是 `Only by doing so...`。
+
+### 2.2 单图表（趋势 / 占比）——描述句式库
+
+**别用** `As can be seen from the chart`。直接用数据本身开头：
+
+- `Between 2014 and 2023, [A] rose from X to Y, while [B] ...`
+- `[A] accounts for the largest share (X%), followed by [B] (Y%) and [C] (Z%).`
+- `The steepest movement is in [A], up X points over the decade; [B], by contrast, barely shifted.`
+- `X% of respondents named [A] as their chief concern — nearly twice the share citing [B].`
+- 倍数：`[A] is roughly three times as large as [B]` / `[A] doubled, from X to Y` / `the figure tripled`.
+- 句式升级：
+  - 分词结果状语：`..., reaching X by 2023.`
+  - 非限定定语从句：`..., which is where the two lines begin to diverge.`
+  - 强调：`It is [A], not [B], that drives the gap.`
+  - 同位语：`..., a shift no single policy can explain.`
+
+**趋势词轮换**：上升 `rise / climb / surge / soar`；下降 `decline / slump / plunge / level off`；波动 `fluctuate within a narrow range`；幅度 `sharp / dramatic / marginal / gradual`；峰值 `peak at X` / `bottom out at X`。占比 `account for / constitute / make up / represent`。
+
+### 2.3 双图表（2026 新题型，最该单独练）
+
+**关键不是"分别描述两张图"，而是写出两图之间的关系。** 只把两张图各念一遍数据，最多四档；能指出"态度分布"和"顾虑排序"互为解释，才进得了高档。
+
+**关系句骨架**：
+
+- `Read together, the two charts suggest that [现象] is less a verdict on [A] than a negotiation over [B].`
+- `The group most willing to [X] is also the group most insistent on [Y].`
+- `What the second chart adds is a condition: [态度] will translate into [行为] only once [顾虑] is settled.`
+- `[A] dominates by a wide margin, well ahead of [B] and [C] — an ordering that is telling.`
+
+**示范段（养老机器人，约 95 词，故意不写死数字）**：
+
+```
+Read together, the two charts describe a market that is curious but cautious. Roughly two
+thirds of respondents accept elderly-care robots in some form, yet the largest single bloc
+still withholds full approval. The second chart explains the hesitation: safety dominates
+the list of concerns by a wide margin, well ahead of price and convenience. That ordering
+is telling. Because these machines are entrusted with frail users — a fall, a missed dose —
+a malfunction carries a cost no discount can offset, so affordability fades beside
+reliability. Acceptance, in other words, is conditional rather than reluctant.
+```
+
+> 考场务必把 `roughly two thirds` / `by a wide margin` 换成**原卷上的真实百分比**，并点明两张图各自是什么图（饼图 / 柱状图）。这一步就是"话题专属细节"，也是反模板最有效的部分。
+
+---
+
+## 3. 小作文：格式是硬分，内容要贴题
+
+### 3.1 格式（错一处直接扣档）
+
+| 文体 | 必备部件 | 常见硬伤 |
+|---|---|---|
+| 书信 | 顶格 `Dear ...,` → 正文 2–3 段 → `Yours sincerely,` / `Yours,` → `Li Ming` | 漏逗号、写真实姓名、写日期、称呼与敬语不配对 |
+| 通知 | 居中标题 `Notice` → 正文（事项/时间/地点/对象/参与方式）→ 右下角落款单位 + 日期 | 写成书信格式、忘写标题、缺时间地点 |
+| 备忘录 | `To: / From: / Date: / Subject:` → 正文（无称呼、无敬语） | 多写了 `Dear...` 或 `Yours...` |
+
+**语域**：给教授 / 机构 / 陌生人 → 完整句、无缩写、无感叹号（`I would appreciate it if you could...`）；给朋友 / 同学 → 半正式，可用缩写（`I'm writing to...`）。小作文**不写日期**（通知除外），一律署名 `Li Ming`。
+
+### 3.2 复合任务怎么拆（2026 的新难点）
+
+题目给几个要点就覆盖几个，**一个要点至少一句话**，写之前先把要点列成三行：
+
+| 复合类型 | 拆解 |
+|---|---|
+| 介绍 + 答疑 | 段1 说明来意 → 段2 介绍对象（2 个具体细节）+ 直接回答对方的问题 → 段3 补一个自然延伸（邀请/提供进一步帮助） |
+| 建议 + 投诉 | 段1 说明身份与来意 → 段2 先陈述问题及影响（投诉），再给 2 条可操作建议 → 段3 期待处理 |
+| 通知 + 招募 | **仍按通知格式写**，招募内容放进正文，不要另起一封带称呼的信 |
+
+### 3.3 各类信的"接口句"（只备开头/结尾，不背整篇）
+
+| 类型 | 开头（任选其一） | 结尾（任选其一） |
+|---|---|---|
+| 介绍 / 说明 | `Since you asked about ..., here is a little of its story.` / `I'm writing to fill in the background on ...` | `Do let me know if any of this needs unpacking.` |
+| 建议 | `Having used ... for a term, I'd like to put two practical ideas to you.` / `You asked for my thoughts on ...; here are two that I think would actually work.` | `I'd be glad to spell either of them out in more detail.` |
+| 投诉 | `I'm afraid ... has fallen short of what was promised, and I'd like to see it put right.` | `Thanks for taking the time to look into this.` |
+| 邀请 | `We're putting together ... on ... and would be glad if you could join us.` | `Let me know by ... so I can save you a place.` |
+| 感谢 | `I'm still thinking about ... — it made a real difference to ...` | `I hope I can return the favour one day.` |
+| 咨询 | `Before I sign up for ..., could you clarify two points?` | `Any information you can spare would be a great help.` |
+
+> 这些是"接口"，把省略号换成题目里的具体信息即可；**不要**把它们连成一整篇背下来。
+
+### 3.4 完整示范（2026 家书介绍信改写版，约 100 词）
+
+```
+Dear Paul,
+
+Since you asked about the family letters I posted, here is a little of their story. Written
+between the 1950s and the 1990s, they are ordinary notes between parents and children —
+greetings, small worries, news from home. What moves readers is the handwriting: unlike a
+typed message, it keeps the writer's temper on the page.
+
+You also wondered where to see them. They are on display at the Urban Culture Museum this
+month, with free entry. I'd be glad to come along and translate, if a weekend suits you.
+
+Yours,
+Li Ming
+```
+
+要点覆盖：① 介绍家书（年代、内容、手写之可贵）② 回答对方问题（在哪能看到）③ 自然延伸（陪同翻译）。语气是朋友间半正式，用了缩写，符合 `Paul` 这个收信人。
+
+---
+
+## 4. 单词储备：按"能直接用"的方式记
+
+> 记**搭配和短句**，不要孤立背单词。生僻词用不准反而扣分，优先保证准确。
+
+### 4.1 功能表达（写作的"骨架词"，轮换用）
+
+| 功能 | 别再只用 | 可轮换 |
+|---|---|---|
+| 观点 | I think | `I'd argue` / `It seems to me` / `I'm inclined to think` / `The evidence points to` |
+| 因果 | because / so | `stem from` / `is rooted in` / `owing to` / `give rise to` / `account for` / `consequently` |
+| 转折 | but / however | `yet` / `that said` / `even so` / `whereas` / `for all that` / `nevertheless` |
+| 递进 | moreover / furthermore | `more to the point` / `what matters more` / `beyond that` / `in turn` |
+| 举例 | for example | `Consider X, where ...` / `Take the case of X` / `X is a case in point` |
+| 让步 | although | `Admittedly, ... Yet ...` / `Granting that ..., it does not follow that ...` / `That is true as far as it goes, but ...` |
+| 收束 | in conclusion | `The upshot is ...` / `Taken together, ...` / `What this amounts to is ...` |
+| 图表 | show | `illustrate` / `reveal` / `suggest` / `point to` / `bear out` |
+
+### 4.2 六大话题主题词（含 2026–2027 新增热点）
+
+- **教育学习**：lifelong learning、digital literacy、critical thinking、self-directed learning、generative-AI-assisted learning、personalized learning、bridge the digital divide、equal digital access、filter online information、identify misinformation、avoid blind acceptance、academic pressure、well-rounded development、practical competence、growth mindset、information screening
+
+- **科技与 AI**：generative AI、large language model、algorithmic recommendation、algorithmic bias、deepfake、digital privacy、data leakage、human–AI collaboration、over-reliance on algorithms、pose ethical risks、reshape working patterns、boost productivity、human supervision、strike a balance、rational use of AI tools、digital detox
+
+- **环境与可持续**：carbon neutrality、carbon footprint、carbon emission、ecological degradation、biodiversity protection、renewable energy、circular economy、low-carbon lifestyle、eco-conscious consumption、over-consumption、throw-away culture、energy conservation、resource depletion、sustainable development、corporate environmental responsibility
+
+- **社会与公共议题**：aging society、population aging、elderly-care robot（2026 真题）、care-giving gap、public health、mental health、psychological pressure、healthcare system、social cohesion、social trust、public morality、volunteer / community service、urbanization、rural revitalization、wealth gap、social mobility、civic consciousness
+
+- **文化与传承**：cultural heritage、intangible cultural heritage、traditional craftsmanship、cultural relics、cultural identity、cultural continuity、cultural preservation、cultural diversity、intercultural communication、mutual learning、cultural integration、cultural export、handwritten / family letters、cross-cultural understanding（2026 真题相关）
+
+- **个人品质与发展**：perseverance、resilience、integrity、self-discipline、humility、adaptability、initiative、accountability、self-reflection、strive for excellence、learn from failures、face challenges、time management、emotional intelligence、teamwork、growth mindset、continuous improvement
+
+### 4.3 基础词升级表（最见效的一张）
+
+| 基础 | 换成 |
+|---|---|
+| important | `pivotal` / `consequential` / `central` / `carries weight` |
+| solve | `address` / `tackle` / `resolve` / `ease` / `come to grips with` |
+| show | `illustrate` / `reveal` / `suggest` / `point to` / `bear out` |
+| cause | `give rise to` / `bring about` / `drive` / `fuel` / `account for` |
+| help | `enable` / `make it possible to` / `ease` / `give sb a way to` |
+| good | `sound` / `worthwhile` / `constructive` / `beneficial` |
+| bad | `harmful` / `counterproductive` / `corrosive` / `ill-judged` |
+| many | `a substantial share` / `a sizeable minority` / `a growing body of` |
+| use | `draw on` / `rely on` / `put ... to work` / `turn to` |
+| change | `reshape` / `shift` / `transform` / `alter the terms of` |
+
+### 4.4 论证角度库（没内容写时的三个抽屉）
+
+- **个人层面**：`raise awareness` / `cultivate a habit` / `satisfy a need` / `lower the cost of trying` / `short-circuit the struggle`
+- **制度 / 社会层面**：`incentives` / `curricula` / `public services` / `regulation` / `social norms` / `peer effect` / `institutions amplify this`
+- **长远影响**：`compound over time` / `shape the next generation` / `become hard to reverse` / `lock in a pattern`
+- **让步反驳**：`Admittedly, ... Yet ...` / `Granting that ..., it does not follow that ...` / `That is true as far as it goes, but ...`
+
+> 用法：任何社会类话题从"个人 → 制度 → 长远"里挑两个，品质类话题从"内在动力 → 外部环境 → 价值导向"里挑两个，每段配一句具体解释，中间段就撑起来了。
+
+---
+
+## 5. 最后阶段的练法与考场自检
+
+**每周**：1 篇大作文（30 分钟）+ 1 篇小作文（15 分钟），用答题卡手写，练字也练手感。写完**先自查再对范文**，重点改语法错误和啰嗦句。
+
+**建自己的语料库**：精读真题阅读时，把地道表达（4–7 个/篇）摘出来，改造成能写进作文的句子，补进上面的模块备选里。从真题里来的句子比模板书里的更自然，也不容易撞。
+
+**考场比赛流程**：
+- 大作文：5 分钟列提纲（定主题 → 挑 M1/M6 → 想两个论证角度和一个具体例子）→ 22 分钟写 → 3 分钟检查
+- 小作文：3 分钟把题干要点列成三行并判断题型/语域 → 10 分钟写 → 2 分钟查格式
+
+**交卷前 6 项自检**：
+
+1. 有没有跑题？主题词是否全程一致（别中途换概念）
+2. 题干每个要点是否都有一句话对应（小作文尤其）
+3. 格式：称呼、逗号、敬语、`Li Ming`；通知有没有标题和落款
+4. 禁用句扫描：`With the development of...`、`As is vividly shown...`、`First and foremost`、`Only by doing so...`、`In a word` —— 出现就改写
+5. 词数：大作文 180–195 词，小作文 100–110 词；宁可句子短而准，不要长句堆错
+6. 语法三查：主谓一致、时态、单复数；错处轻轻划一道线，别涂成一团
+
+---
+
+## 6. 来源与可信度说明
+
+- **考情 / 评分标准**：考研英语大纲五档评分标准；2026 真题参考答案 PDF 与多家机构（新东方在线/新东方考研网、启航、好老师考研、新航道、PrepEdu、齐鲁晚报考后报道）的考情分析交叉核对。
+- **方法论**：王江涛《考研英语高分写作》、潘赟《九宫格写作法》、石雷鹏《30 个功能句搞定考研英语作文》/ 七步法、Monkey（边明锐）冲刺课，以及各机构 2027「反模板化」备考文章的共识部分。
+- **主题词**：新东方 2027 写作高频主题词整理、考研英语写作主题词库、中国研究生招生信息网写作词汇指导，并补入 2026 真题相关词（养老机器人、家书）。
+- **明确标注为推测的内容**：2027 话题预测、字数上调传闻 —— 仅作练手方向，不视为官方结论。
+- **本资料的所有英文段落与句式**均为按上述方法重新撰写，未复制任何一本教材的范文；可直接背诵使用，但仍建议按 §1.2 再改一遍成你自己的话。
+
+---
+
+*配套文件：`index.html`（手机阅读版，单文件离线可用）、`词汇表.csv`（可导入背词 App）。*
+</script>
+<script>
+(function(){
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function inline(s){
+    s=esc(s);
+    s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+    s=s.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+    s=s.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g,'$1<em>$2</em>');
+    return s;
+  }
+  function cells(r){return r.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(function(x){return x.trim();});}
+  function render(md){
+    var L=md.split(/\r?\n/),out=[],toc=[],i=0;
+    var special=/^(#{1,4}\s|```|\s*\||>\s?|---\s*$|\s*[-*]\s|\s*\d+\.\s)/;
+    while(i<L.length){
+      var line=L[i];
+      if(/^```/.test(line)){
+        var buf=[];i++;
+        while(i<L.length&&!/^```/.test(L[i])){buf.push(L[i]);i++;}i++;
+        out.push('<pre><button class="cp" type="button">复制</button><code>'+esc(buf.join('\n'))+'</code></pre>');continue;
+      }
+      var h=line.match(/^(#{1,4})\s+(.*)$/);
+      if(h){var lv=h[1].length,id='s'+toc.length,t=h[2].trim();toc.push({id:id,lv:lv,t:t});
+        out.push('<h'+lv+' id="'+id+'">'+inline(t)+'</h'+lv+'>');i++;continue;}
+      if(/^\s*\|/.test(line)){
+        var rows=[];while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++;}
+        var head=cells(rows[0]),body=rows.slice(1).filter(function(r){return !/^\s*\|[\s:/-|]+/|/s*$/.test(r);}).map(cells);
+        var s='<div class="tw"><table><thead><tr>'+head.map(function(x){return '<th>'+inline(x)+'</th>';}).join('')+'</tr></thead><tbody>';
+        body.forEach(function(r){s+='<tr>'+r.map(function(x){return '<td>'+inline(x)+'</td>';}).join('')+'</tr>';});
+        out.push(s+'</tbody></table></div>');continue;
+      }
+      if(/^>\s?/.test(line)){
+        var bq=[];while(i<L.length&&/^>\s?/.test(L[i])){bq.push(L[i].replace(/^>\s?/,''));i++;}
+        out.push('<blockquote>'+inline(bq.join(' '))+'</blockquote>');continue;
+      }
+      if(/^---\s*$/.test(line)){out.push('<hr>');i++;continue;}
+      var ord=/^\s*\d+\.\s+/.test(line),bul=/^\s*[-*]\s+/.test(line);
+      if(ord||bul){
+        var items=[];
+        while(i<L.length&&(ord?/^\s*\d+\.\s+/.test(L[i]):/^\s*[-*]\s+/.test(L[i]))){
+          items.push(L[i].replace(ord?/^\s*\d+\.\s+/:/^\s*[-*]\s+/,''));i++;}
+        var tag=ord?'ol':'ul';
+        out.push('<'+tag+'>'+items.map(function(x){return '<li>'+inline(x)+'</li>';}).join('')+'</'+tag+'>');continue;
+      }
+      if(!line.trim()){i++;continue;}
+      var p=[line];i++;
+      while(i<L.length&&L[i].trim()&&!special.test(L[i])){p.push(L[i]);i++;}
+      out.push('<p>'+inline(p.join(' '))+'</p>');
+    }
+    return {html:out.join('\n'),toc:toc};
+  }
+  var src=document.getElementById('md').textContent;
+  var r=render(src),doc=document.getElementById('doc'),tocEl=document.getElementById('toc');
+  doc.innerHTML=r.html;
+  tocEl.innerHTML=r.toc.map(function(x){return '<a class="lv'+x.lv+'" href="#'+x.id+'">'+esc(x.t)+'</a>';}).join('');
+  // 主题
+  var root=document.documentElement,TH='jx-essay-theme';
+  var saved=localStorage.getItem(TH);
+  root.setAttribute('data-theme',saved||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+  document.getElementById('theme').onclick=function(){var n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);localStorage.setItem(TH,n);};
+  // 字号
+  var fs=parseFloat(getComputedStyle(root).fontSize)||16;
+  function setFs(v){fs=Math.max(13,Math.min(22,v));root.style.setProperty('--fs',fs+'px');localStorage.setItem('jx-essay-fs',fs);}
+  var sf=parseFloat(localStorage.getItem('jx-essay-fs'));if(sf)setFs(sf);
+  document.getElementById('fs+').onclick=function(){setFs(fs+1);};
+  document.getElementById('fs-').onclick=function(){setFs(fs-1);};
+  // 目录抽屉
+  document.getElementById('menu').onclick=function(){tocEl.classList.toggle('open');};
+  tocEl.addEventListener('click',function(e){if(e.target.tagName==='A'&&innerWidth<=860)tocEl.classList.remove('open');});
+  // 搜索：滚动到首个命中并高亮，显示命中数
+  var q=document.getElementById('q'),hint=document.getElementById('hint'),timer;
+  q.addEventListener('input',function(){
+    clearTimeout(timer);timer=setTimeout(function(){
+      Array.prototype.forEach.call(doc.querySelectorAll('.hit'),function(n){n.classList.remove('hit');});
+      var k=q.value.trim().toLowerCase();
+      if(!k){hint.style.display='none';return;}
+      var blocks=Array.prototype.slice.call(doc.children),hits=blocks.filter(function(n){return n.textContent.toLowerCase().indexOf(k)>=0;});
+      if(hits.length){hits[0].classList.add('hit');hits[0].scrollIntoView({behavior:'smooth',block:'center'});}
+      hint.textContent=hits.length?('命中 '+hits.length+' 处'):'无匹配';
+      hint.style.display='block';
+    },220);
+  });
+  // 复制代码块
+  document.addEventListener('click',function(e){
+    if(!e.target.classList.contains('cp'))return;
+    var t=e.target.parentNode.querySelector('code').textContent;
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){e.target.textContent='已复制';setTimeout(function(){e.target.textContent='复制';},1200);});}
+  });
+  // 目录当前项
+  var links=tocEl.querySelectorAll('a');
+  var obs=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){Array.prototype.forEach.call(links,function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+en.target.id);});}});},{rootMargin:'-10% 0px -80% 0px'});
+  Array.prototype.forEach.call(doc.querySelectorAll('h1,h2,h3,h4'),function(h){obs.observe(h);});
+})();
+</script></body></html>

@@ -1,0 +1,174 @@
+{
+  "plugins": [
+    {
+      "file": "plugin_kp_gap.py",
+      "name": "kp_gap",
+      "version": "1.0.0",
+      "description": "考点覆盖缺口：空考点 / 孤儿考点 / 章节错位 / 空章节",
+      "author": "鲸析官方",
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "logging"
+      ],
+      "note": "考点覆盖缺口：大纲里写了却从没考过的考点，以及挂在不存在考点上的题。"
+    },
+    {
+      "file": "plugin_paper.py",
+      "name": "paper",
+      "version": "1.0.0",
+      "description": "组卷导出：按章节/题型/年份筛题，出 Markdown 或可打印 HTML",
+      "author": "鲸析官方",
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "fs",
+        "logging"
+      ],
+      "note": "组卷导出：按章节 / 题型 / 年份筛题，导出一份能直接打印的卷子。"
+    },
+    {
+      "file": "plugin_time_plan.py",
+      "name": "time_plan",
+      "version": "1.0.0",
+      "description": "做题时长估算与练习计划：按题型/难度估时，排每日刷题量",
+      "author": "鲸析官方",
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "logging"
+      ],
+      "note": "做题时长估算与练习计划：一天 40 分钟，两周能刷完第 3 章吗？"
+    },
+    {
+      "file": "plugin_wrongbook.py",
+      "name": "wrongbook",
+      "version": "1.0.0",
+      "description": "错题本：收藏与错题，按 1/2/4/7/15 天间隔安排复习",
+      "author": "鲸析官方",
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "logging"
+      ],
+      "note": "错题本：把做错的题收起来，按 1/2/4/7/15 天的节奏提醒复习。"
+    },
+    {
+      "file": "sample_stats.py",
+      "name": "sample_stats",
+      "version": "1.0.0",
+      "description": "示例插件：提供一个只读的科目统计工具，并演示独立运行方式",
+      "author": "项目示例",
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "logging"
+      ],
+      "note": "示例插件：注册一个**只读** AI 工具，并演示如何独立运行。"
+    }
+  ],
+  "scripts": [
+    {
+      "file": "script_dup_questions.py",
+      "title": "重复题检测",
+      "group": "自检修复",
+      "description": "按 blocks 归一化后查完全重复与近似重复（不依赖 text 字段）。",
+      "params": [
+        [
+          "threshold",
+          "近似阈值 0-1",
+          "0.85"
+        ],
+        [
+          "limit",
+          "最多列出多少组",
+          "30"
+        ]
+      ],
+      "note": "重复 / 近似题检测：找出「同一道题录了两遍」和「只改了几个字的变体」。"
+    },
+    {
+      "file": "script_edits_health.py",
+      "title": "修改层健康检查",
+      "group": "自检修复",
+      "description": "查孤儿修改记录、字段拼错、记录不完整、历史堆积。",
+      "params": [
+        [
+          "limit",
+          "每类最多列出多少条",
+          "30"
+        ],
+        [
+          "max_history",
+          "同一题改多少次算堆积",
+          "10"
+        ]
+      ],
+      "note": "修改层健康检查：用户改过之后，数据有没有悄悄坏掉。"
+    },
+    {
+      "file": "script_formula_lint.py",
+      "title": "公式体检",
+      "group": "自检修复",
+      "description": "扫描 $ 配对、\\frac/\\sqrt 参数、Unicode 与 LaTeX 混用、上下标悬空。",
+      "params": [
+        [
+          "limit",
+          "最多列出多少条",
+          "40"
+        ]
+      ],
+      "note": "公式体检：扫描题库里的数学记号，找出会让渲染出错或前后不一致的写法。"
+    },
+    {
+      "file": "script_outline_crosscheck.py",
+      "title": "大纲 × 题库核对",
+      "group": "数据查看",
+      "description": "列出空考点、孤儿考点、章节错位、空章节。",
+      "params": [
+        [
+          "limit",
+          "每类最多列出多少条",
+          "40"
+        ]
+      ],
+      "note": "大纲 × 题库交叉核对：哪些考点压根没考过，哪些题挂在了不存在的大纲节点上。"
+    },
+    {
+      "file": "script_sample_audit.py",
+      "title": "题量分布（示例）",
+      "group": "导入脚本",
+      "description": "统计当前科目的题量与年份覆盖，演示参数与中断的写法。",
+      "params": [
+        [
+          "top",
+          "只显示前 N 年",
+          "5"
+        ]
+      ],
+      "note": "示例导入脚本（可复制改造成自己的脚本）。"
+    },
+    {
+      "file": "script_text_quality.py",
+      "title": "文本质量体检",
+      "group": "自检修复",
+      "description": "查连续空格、重复标点、括号半边、OCR 残留、被抽断的半截题。",
+      "params": [
+        [
+          "limit",
+          "每类最多列出多少条",
+          "30"
+        ],
+        [
+          "max_len",
+          "单题正文多少字算超长",
+          "1200"
+        ]
+      ],
+      "note": "文本质量体检：找排版脏、OCR 残留、被 PDF 抽断的半截题。"
+    }
+  ]
+}

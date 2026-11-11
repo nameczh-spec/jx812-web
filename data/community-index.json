@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "name": "本机源",
+  "entries": [
+    {
+      "id": "kp-gap",
+      "type": "plugin",
+      "name": "考点覆盖缺口：空考点 / 孤儿考点 / 章节错位 / 空章节",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "考点覆盖缺口：空考点 / 孤儿考点 / 章节错位 / 空章节",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库与大纲，在内存里做集合比对，不写任何数据、不联网。新增一个页面（命题分析 → 考点缺口）和一个 AI 工具 kp_gap。",
+      "notes": "静态审核：warn（2 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "分析",
+        "大纲",
+        "只读"
+      ],
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "logging"
+      ],
+      "file": "kp-gap-1.0.0.zip",
+      "sha256": "10894c3b05dd4e27c33900bbe0d593c275bc782ca6ad49447d8872571dbc7d0d",
+      "size": 5091,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "1ea73f7e06e6e58f17ce239441351d1dc26d768605b9303964de9d896631ea4b"
+        },
+        {
+          "path": "plugin.py",
+          "sha256": "d7bcb25327ab1463e0d60948b8de4cd3db27cd45b6cbff0d3755a46367a8b6e8"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "type": "plugin",
+      "name": "组卷导出：按章节/题型/年份筛题，出 Markdown 或可打印 HTML",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "组卷导出：按章节/题型/年份筛题，出 Markdown 或可打印 HTML",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库，按条件组卷并生成 Markdown / HTML 文本。只有你点「导出」时才会写你选定的那个文件，其余时间不碰磁盘、不联网。",
+      "notes": "静态审核：warn（2 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "组卷",
+        "导出",
+        "只读"
+      ],
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "fs",
+        "logging"
+      ],
+      "file": "paper-1.0.0.zip",
+      "sha256": "1c003d21b8fa506ea5eb14b787eba4beef063f42ac6fdd8eb7a686ff234212e9",
+      "size": 7443,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "639c8d858c0ab9f330c06d38e90a67ceb8beee50aeb3207b4ec96a59ae9729ba"
+        },
+        {
+          "path": "plugin.py",
+          "sha256": "83827966406b01f07bc43e521fd6ada6b11a4756c9c155f04a1d3a4bb306bc09"
+        }
+      ]
+    },
+    {
+      "id": "time-plan",
+      "type": "plugin",
+      "name": "做题时长估算与练习计划：按题型/难度估时，排每日刷题量",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "做题时长估算与练习计划：按题型/难度估时，排每日刷题量",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "纯计算：按题型与难度估做题时长、排每日计划。只读题库，不写文件、不联网、无页面。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "计划",
+        "估时",
+        "只读"
+      ],
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "logging"
+      ],
+      "file": "time-plan-1.0.0.zip",
+      "sha256": "0b1590878788ef52b1e986b7a1deb34115815b0371e9d1ce911a1164f19f61c3",
+      "size": 3300,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "e66e03c51a30c2eb1a33cc2641b23112332f537d7e83cdab6789b438ca960904"
+        },
+        {
+          "path": "plugin.py",
+          "sha256": "c6c3df380563f4e2dd45953ac52af08a0532528a003d4dd5185b68e8de89023f"
+        }
+      ]
+    },
+    {
+      "id": "wrongbook",
+      "type": "plugin",
+      "name": "错题本：收藏与错题，按 1/2/4/7/15 天间隔安排复习",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "错题本：收藏与错题，按 1/2/4/7/15 天间隔安排复习",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "错题本数据存在插件自己的配置里（data/config/plugins/wrongbook.json），不修改题库、不联网。新增页面（真题分析 → 错题本）和三个 AI 工具。",
+      "notes": "静态审核：warn（2 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "错题本",
+        "复习",
+        "只读"
+      ],
+      "permissions": [
+        "sdk.read",
+        "tools",
+        "ui",
+        "logging"
+      ],
+      "file": "wrongbook-1.0.0.zip",
+      "sha256": "793793f7df88938f01cc06dbb2460f722a6fab0658102f5baf044c733e155dd5",
+      "size": 6738,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "84a7d569d769321f3bf647b5f1ce0b34e31ed29117cb43de7b12ee13956340bd"
+        },
+        {
+          "path": "plugin.py",
+          "sha256": "0099726b83dffd89b4b3c7f7be54454e3cc081ad8bc8c8010e048569936afb7f"
+        }
+      ]
+    },
+    {
+      "id": "dup-questions",
+      "type": "script",
+      "name": "重复题检测",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "按 blocks 归一化后查完全重复与近似重复（不依赖 text 字段）。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库，按 blocks 归一化后做哈希与 3-gram 相似度比对。不写文件；注意它不依赖 text 字段（有些科目 text 全为空）。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "自检",
+        "去重",
+        "只读"
+      ],
+      "permissions": [],
+      "file": "dup-questions-1.0.0.zip",
+      "sha256": "de7aa104f79e08b049152d70c3fdb26ed7043a590d6c4533421371aa1953f03d",
+      "size": 3586,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "d09105f9081a0a0071cd797639eead74d26d4c2330efd342e73cb2b00294a551"
+        },
+        {
+          "path": "script_dup_questions.py",
+          "sha256": "156dda673b99f0025ce94552ca28bc4a1dbad529e8c9f4308aeb3ad7f14521dd"
+        }
+      ]
+    },
+    {
+      "id": "edits-health",
+      "type": "script",
+      "name": "修改层健康检查",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "查孤儿修改记录、字段拼错、记录不完整、历史堆积。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库与修改记录，检查孤儿记录、字段拼错、记录不完整。不写文件。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "自检",
+        "修改层",
+        "只读"
+      ],
+      "permissions": [],
+      "file": "edits-health-1.0.0.zip",
+      "sha256": "53b417eb18fac6154ba7ac434df4813716678094276a8de6a36d524e16b20e9a",
+      "size": 2899,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "be4dd8717a051fc32e451fa7c6fa82774cad173f868820401ded63ed5afe2246"
+        },
+        {
+          "path": "script_edits_health.py",
+          "sha256": "e9ac89ad8e54b1789c7fb3846fd51d10c90f4b0f2bcc82fd8e5d2be6eeb68f5e"
+        }
+      ]
+    },
+    {
+      "id": "formula-lint",
+      "type": "script",
+      "name": "公式体检",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "扫描 $ 配对、\\frac/\\sqrt 参数、Unicode 与 LaTeX 混用、上下标悬空。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库，扫描 $ 配对 / \\frac 参数 / Unicode 与 LaTeX 混用等问题，结果只打印到输出框，不写文件。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "自检",
+        "公式",
+        "只读"
+      ],
+      "permissions": [],
+      "file": "formula-lint-1.0.0.zip",
+      "sha256": "5479f7d41222b083f2a70761399250d1c6cd00d0d5b6736e2a0e1511f17413bc",
+      "size": 4165,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "defe5f0397fc936719351b3308a955dabc55de689e9a0e973d7c57d26aca578e"
+        },
+        {
+          "path": "script_formula_lint.py",
+          "sha256": "9694633d92ddedcedcebb30425035ef32578efd19f866cf6a7a38cd9d6c387e2"
+        }
+      ]
+    },
+    {
+      "id": "outline-crosscheck",
+      "type": "script",
+      "name": "大纲 × 题库核对",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "列出空考点、孤儿考点、章节错位、空章节。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库与大纲，比对空考点 / 孤儿考点 / 章节错位。不写文件。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "自检",
+        "大纲",
+        "只读"
+      ],
+      "permissions": [],
+      "file": "outline-crosscheck-1.0.0.zip",
+      "sha256": "dd4685038967b0875018af8ba50170ab2225edd2abe19273b8559fdc5820b566",
+      "size": 3116,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "d78357490f8f452cb2569a8a6c6f72bcc439a0f7b42bf07d94aedbaca3ec2a57"
+        },
+        {
+          "path": "script_outline_crosscheck.py",
+          "sha256": "0d84edb08631560f7559a20f9142dc09a12b4dc4fe12ff59af748dfbd8099cbd"
+        }
+      ]
+    },
+    {
+      "id": "sample-audit",
+      "type": "script",
+      "name": "题量分布（示例）",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "统计当前科目的题量与年份覆盖，演示参数与中断的写法。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库，不联网、不写数据。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [],
+      "permissions": [],
+      "file": "sample-audit-1.0.0.zip",
+      "sha256": "29ca1869520a2202a82645cbda8202a5b15280d3fadc28642cba536dbc52de61",
+      "size": 1334,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "4b75e1e019e7e959d610672f2e1378d5cc901e4be1961baf09ad418bb8e184b5"
+        },
+        {
+          "path": "script_sample_audit.py",
+          "sha256": "65f1e5e18ffcfbfd2df72fa1c7fe3583f07ce4fd88441c45dc4562d0d752012d"
+        }
+      ]
+    },
+    {
+      "id": "text-quality",
+      "type": "script",
+      "name": "文本质量体检",
+      "version": "1.0.0",
+      "author": "鲸析官方",
+      "description": "查连续空格、重复标点、括号半边、OCR 残留、被抽断的半截题。",
+      "license": "MIT",
+      "homepage": "",
+      "declaration": "只读题库，检查连续空格、重复标点、括号未闭合、OCR 残留、疑似截断。不写文件。",
+      "notes": "静态审核：ok（0 条提示）",
+      "min_app_version": "2.0",
+      "published_at": "2026-11-01",
+      "tags": [
+        "自检",
+        "排版",
+        "只读"
+      ],
+      "permissions": [],
+      "file": "text-quality-1.0.0.zip",
+      "sha256": "bd48041b9fdda907e85acf96ca065d5c8ca65e5bae6b7666bf6acb51bdc54e22",
+      "size": 3943,
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "d69ec62c400d1eed8e985d0f87b45e1df36b627a733ece4e6528de83e9e76d5f"
+        },
+        {
+          "path": "script_text_quality.py",
+          "sha256": "8d306db034cf8378226c8f301274d915ea34151e306fd210beff7c86af7e0dbc"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-01 14:01:15"
+}

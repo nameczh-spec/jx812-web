@@ -1,0 +1,21 @@
+# 公开仓库防呆：任何密钥 / 凭据 / 本机配置都不得进入这个静态站点仓库。
+# 桌面版的 data/secrets/ai_keys.json 属于本机环境，网页版从不读取、从不复制。
+data/secrets/
+secrets/
+ai_keys.json
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+*.env
+config.local.json
+credentials.json
+service-account*.json
+
+# 本机产物
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
