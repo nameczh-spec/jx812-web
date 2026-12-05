@@ -1,6 +1,6 @@
 /* 离线缓存：首屏资源预缓存，其余同源 GET 走「缓存优先 + 后台更新」。
    scope 用相对路径，兼容 GitHub Pages 的项目子路径。 */
-var CACHE = 'jingxi-web-v3';
+var CACHE = 'jingxi-web-v4';
 var CORE = [
   './', './index.html', './manifest.webmanifest', './robots.txt',
   './css/app.css',
@@ -42,6 +42,14 @@ self.addEventListener('fetch', function (e) {
       var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put('./index.html', copy); });
       return res;
     }).catch(function () { return caches.match('./index.html'); }));
+    return;
+  }
+  // JSON 数据优先走网络，保证题库更新后立即可见；离线时回落到缓存
+  if (url.pathname.indexOf('/data/') >= 0 && /\.json($|\?)/.test(url.pathname + url.search)) {
+    e.respondWith(fetch(req).then(function (res) {
+      if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+      return res;
+    }).catch(function () { return caches.match(req); }));
     return;
   }
   e.respondWith(caches.match(req).then(function (hit) {
