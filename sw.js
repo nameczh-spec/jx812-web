@@ -1,6 +1,6 @@
 /* 离线缓存：首屏资源预缓存，其余同源 GET 走「缓存优先 + 后台更新」。
    scope 用相对路径，兼容 GitHub Pages 的项目子路径。 */
-var CACHE = 'jingxi-web-v4';
+var CACHE = 'jingxi-web-v5';
 var CORE = [
   './', './index.html', './manifest.webmanifest', './robots.txt',
   './css/app.css',
