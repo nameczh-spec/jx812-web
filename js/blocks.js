@@ -4,6 +4,17 @@
   var U = JX.util, D = JX.data, S = JX.store, B = JX.blocks = {};
   B.currentIndex = -1;
 
+  // 历史版本把「采 分 点（背诵版）」塞进 ablocks 末尾；用户编辑答案时整块被覆盖，
+  // 采分点就跟着没了。现在采分点独立从 key_points 字段渲染，这里把旧的嵌入段落
+  // 过滤掉，避免同一道题出现两遍采分点。
+  function stripKP(blocks) {
+    if (!Array.isArray(blocks)) return blocks;
+    return blocks.filter(function (b) {
+      if (!b || typeof b !== 'object') return true;
+      return String(b.s || '').indexOf('采 分 点（背诵版）') < 0;
+    });
+  }
+
   B.render = function (blocks, basePath, fallback) {
     if (!(Array.isArray(blocks) && blocks.length)) {
       return fallback ? '<div class="q-blocks"><p>' + U.esc(fallback).replace(/\n/g, '<br>') + '</p></div>' : '';
@@ -48,7 +59,7 @@
       if (x[0] === 'year') v += ' 年';
       else if (x[0] === 'no') v = x[2] + v + ' 题';
       else if (x[0] === 'score') v += x[2];
-      else if (x[0] === 'difficulty') v = x[2] + v;
+      else if (x[0] === 'difficulty') v += x[2] || '难度';
       out.push('<span class="tag">' + U.esc(v) + '</span>');
     });
     // 回忆版来源标记：不要让改编题被误当成官方原卷
@@ -70,7 +81,17 @@
     var sub = D.current, q = sub && sub.effective[i];
     if (!q) return '<div class="empty"><h3>没有找到这道条目</h3></div>';
     var key = S.qkey(sub.id, i), mode = S.s.answerMode;
-    var answerHTML = B.render(q.ablocks, 'data/subjects/' + sub.id + '/', q.answer);
+    var answerHTML = B.render(stripKP(q.ablocks), 'data/subjects/' + sub.id + '/', q.answer);
+    // 采分点独立渲染：只认 key_points 字段，编辑答案时不会被覆盖
+    var kpHtml = '';
+    if (q.key_points && String(q.key_points).trim()) {
+      var kbs = (Array.isArray(q.key_points_blocks) && q.key_points_blocks.length)
+        ? q.key_points_blocks : [{ t: 'p', s: String(q.key_points) }];
+      kpHtml = '<div class="card-title" style="margin-top:14px">采 分 点（背诵版）' +
+        '<span class="sub">答案简化，便于背诵</span></div>' +
+        '<div class="answer-body kp-body">' + B.render(kbs, '', '') + '</div>';
+    }
+    var fullAnswer = answerHTML + kpHtml;
     var head = [q.year ? U.text(q.year) + ' 年' : '', U.text(q.type), q.no ? '第 ' + U.text(q.no) + ' 题' : ''].filter(Boolean).join(' · ');
     var h = '<div class="row tight" style="margin-bottom:10px">' + B.meta(q) + '</div>';
     if (q.answer_corrected) h += '<div class="note info"><b>答案已按 SNA 口径修正</b><div class="small">' +
@@ -83,11 +104,11 @@
         (q.sec ? '<div class="small">' + U.esc(U.text(q.sec)) + '</div>' : '') + '</div>';
     }
     h += '<div class="card-title">题干</div>' + B.render(q.blocks, 'data/subjects/' + sub.id + '/', q.text);
-    if (answerHTML) {
+    if (fullAnswer) {
       h += '<div class="card-title" style="margin-top:16px">参考答案 ' +
         '<span class="sub">' + (mode === 'show' ? '按设置默认展开' : '点下方按钮揭晓') + '</span></div>';
-      if (mode === 'show') h += '<div class="answer-body">' + answerHTML + '</div>';
-      else h += '<div class="answer-body"><div class="answer-hidden" data-act="reveal-answer">' + answerHTML + '</div>' +
+      if (mode === 'show') h += '<div class="answer-body">' + fullAnswer + '</div>';
+      else h += '<div class="answer-body"><div class="answer-hidden" data-act="reveal-answer">' + fullAnswer + '</div>' +
         '<button class="btn sm" data-act="reveal-answer" style="margin-top:8px">揭晓答案</button></div>';
     }
     var note = S.note(key);
@@ -176,6 +197,7 @@
     // 有 blocks 时显示以 blocks 为准，编辑纯文本需要同时覆盖 blocks 才能看到变化
     if (Array.isArray(q.blocks) && q.blocks.length) values.blocks = [{ t: 'p', s: text }];
     if (Array.isArray(q.ablocks) && q.ablocks.length) values.ablocks = [{ t: 'p', s: answer }];
+    // key_points / key_points_blocks 保留原始数据，采分点独立渲染，不随答案编辑丢失
     var before = { text: q.text, answer: q.answer };
     S.edit(key, values);
     S.s.edits[key].before = before; S.save();
